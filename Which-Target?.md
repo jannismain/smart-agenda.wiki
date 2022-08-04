@@ -1,5 +1,10 @@
 ## Desktop Application
 
+### Swift + SwiftUI
+
+- ✔️ refresh Swift(UI) skills
+- ❌ not compatible with Windows / Linux / ...
+
 ### Python + PyQt
 
 - ✔️ plenty of experience
